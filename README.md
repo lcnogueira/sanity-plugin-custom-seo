@@ -3,7 +3,7 @@ This package is being used for learning purposes at the moment! You should NOT u
 
 # sanity-plugin-custom-seo
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 ## Installation
 
